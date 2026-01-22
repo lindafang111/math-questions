@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "求极限：\\(\\lim_{x \\to 0} \\frac{\\sin x}{x}\\)",
+    "answer": "1",
+    "category": "极限"
+  },
+  {
+    "id": 2,
+    "title": "求导：\\(f(x) = x^2 \\ln x\\)",
+    "answer": "\\(f'(x) = 2x \\ln x + x\\)",
+    "category": "导数"
+  },
+  {
+    "id": 3,
+    "title": "计算积分：\\(\\int_0^1 x e^x  dx\\)",
+    "answer": "1",
+    "category": "积分"
+  },
+  {
+    "id": 4,
+    "title": "判断级数收敛性：\\(\\sum_{n=1}^{\\infty} \\frac{1}{n^2}\\)",
+    "answer": "收敛（p-级数，p=2>1）",
+    "category": "级数"
+  }
+]
